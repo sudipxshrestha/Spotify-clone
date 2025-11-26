@@ -1,0 +1,122 @@
+body{
+    background-color: antiquewhite;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+nav{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+nav ul{
+    display: flex; 
+    list-style: none;
+    height: 65px;
+    background-color: black;
+    color: white;
+    padding: 0px, 12px;
+    align-items: center;
+}
+nav ul li{
+    padding: 0 12px;
+}
+.brand img{
+    width: 44px;
+    padding: 0 8px;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+.container{
+    min-height:70vh ;
+    width: 60%;
+    margin: 12px auto;
+    border-radius:10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-image: url('bg.jpg');
+    background-position: center;
+    background-size: cover;
+    overflow: auto;
+    background-color: black;
+    color: white;
+}
+.songItem{
+    height: 40px;
+    width: 380px;
+    background-color: white;
+    border-radius: 50px;
+    margin: 0 5px;
+    color: black;
+    display: flex;
+    align-items: center;
+
+    
+}
+
+.songElement{
+    display: flex;
+    width: 100%;
+    gap: 10px;
+}
+
+
+#cover{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+#text {
+    flex: 1;                 /* take remaining space */
+    white-space: nowrap;
+    overflow: hidden;        /* hide overflow */
+    text-overflow: ellipsis; /* add ... */
+}
+#time {
+    flex-shrink: 0;
+    width: 50px;
+    text-align: right;
+}
+
+/* PLAY BUTTON FIXED SIZE */
+#play-btn {
+    height: 12px;
+    width: 10px;
+    flex-shrink: 0;
+}
+
+.bottom{
+   position: fixed; /* Change sticky to fixed */
+    bottom: 0;
+    width: 100%;     /* Ensure it stretches across the screen */
+    height: 130px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#myProgressBar{
+    width: 80vw;
+}
+
+
+
+.icons img{
+    width: 36px;
+    padding: 10px 40px;
+    cursor: pointer;
+}
+
